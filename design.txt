@@ -1,0 +1,22 @@
+User Prompt
+   ↓
+Planner Agent (Architecture & Design)
+   ↓
+Task Decomposer
+   ↓
+Code Generator Agent
+   ↓
+Reviewer / Refactor Agent
+   ↓
+Executor (run / test)
+   ↓
+Memory (vector + state)
+
+
+Tasks
+1. Create project skeleton
+2. Define Pydantic models
+3. Create DB session
+4. Implement services
+5. Add API routes
+6. Write unit tests
